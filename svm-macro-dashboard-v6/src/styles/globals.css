@@ -1,0 +1,15 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { background: #04060d; color: #f0f4ff; font-family: 'DM Mono', 'Courier New', monospace; }
+
+::-webkit-scrollbar       { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #04060d; }
+::-webkit-scrollbar-thumb { background: #1f2d45; border-radius: 2px; }
+
+button { transition: all 0.15s; cursor: pointer; }
+button:hover { opacity: 0.85; }
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
